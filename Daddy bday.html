@@ -1,0 +1,43 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Daddy!</title>
+<style>
+html,body{margin:0;height:100%;font-family:Arial,sans-serif;overflow-x:hidden;color:#fff}
+body{background:linear-gradient(90deg,#169b62 33%,#fff 33%,#fff 66%,#ff883e 66%);background-size:300% 300%;animation:wave 8s ease infinite;text-align:center}
+@keyframes wave{50%{background-position:100% 50%}}
+.balloon{position:fixed;bottom:-80px;font-size:40px;animation:float 10s linear infinite}
+@keyframes float{to{transform:translateY(-120vh)}}
+#taxi{position:relative;left:-120px;font-size:60px;animation:drive 10s linear infinite}
+@keyframes drive{to{left:110vw}}
+button{padding:14px 24px;font-size:20px;border:none;border-radius:12px}
+#confetti span{position:fixed;top:-10px;animation:fall 3s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.gallery{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.gallery img{width:220px;height:150px;object-fit:cover;border-radius:10px}
+.card{background:rgba(0,0,0,.35);margin:20px;padding:20px;border-radius:16px}
+</style></head><body>
+<div class=balloon style="left:10%;animation-delay:0s">🎈</div>
+<div class=balloon style="left:35%;animation-delay:2s">🎈</div>
+<div class=balloon style="left:70%;animation-delay:4s">🎈</div>
+<h1>🎉 Happy Birthday Daddy! 🎉</h1>
+<div id=taxi>🚕</div>
+<div class=card><p>Click the gift...</p><button onclick="openGift()">🎁 Open Gift</button></div>
+<div id=confetti></div>
+<div id=reveal class=card style="display:none">
+<h2>Happy Birthday Daddy!</h2>
+<h1>You're going on the Belfast Black Cab Murals Tour!</h1>
+<p><b>Sunday 2nd August at 2:00 PM</b></p>
+<div class=gallery>
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Belfast_murals.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Peace_wall_Belfast.jpg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/03/Belfast_Falls_Road_mural.jpg">
+</div>
+<p>Inspired by the famous Belfast Black Cab Murals Tour.</p>
+<h3>Lots of love,<br>Orla, Charlotte, Daniel & Samuel ❤️</h3>
+</div>
+<script>
+function openGift(){
+let c=document.getElementById('confetti');
+for(let i=0;i<150;i++){let s=document.createElement('span');s.textContent='🎊';s.style.left=Math.random()*100+'vw';s.style.animationDelay=(Math.random())+'s';c.appendChild(s);}
+document.getElementById('reveal').style.display='block';
+}
+</script></body></html>
